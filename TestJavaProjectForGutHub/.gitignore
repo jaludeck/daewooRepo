@@ -1,0 +1,15 @@
+/bin/
+# 컴파일된 클래스 및 빌드 결과물
+bin/
+*.class
+
+# 이클립스 전용 개인 설정 파일
+.settings/
+.classpath
+.project
+
+# 압축 파일 및 로그
+*.jar
+*.war
+*.log
+
